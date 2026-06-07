@@ -1,0 +1,181 @@
+{
+  "activation_bytes": {
+    "block0.attn_out": 262144,
+    "block0.attn_weights": 32768,
+    "block0.ffn_hidden": 1048576,
+    "block0.k": 262144,
+    "block0.norm_attn": 262144,
+    "block0.q": 262144,
+    "block0.v": 262144,
+    "block0.x_in": 262144,
+    "block1.attn_out": 262144,
+    "block1.attn_weights": 32768,
+    "block1.ffn_hidden": 1048576,
+    "block1.k": 262144,
+    "block1.norm_attn": 262144,
+    "block1.q": 262144,
+    "block1.v": 262144,
+    "block1.x_in": 262144
+  },
+  "constant_bytes": 536870912,
+  "dtype_bytes": 2,
+  "locations": [
+    {
+      "activation_dependencies": [
+        "block0.k",
+        "block0.v",
+        "block0.x_in",
+        "block1.q",
+        "block1.k",
+        "block1.v",
+        "block1.attn_weights"
+      ],
+      "block": 0,
+      "in_features": 1024,
+      "kind": "q",
+      "name": "block0.q",
+      "out_features": 1024
+    },
+    {
+      "activation_dependencies": [
+        "block0.q",
+        "block0.v",
+        "block0.x_in",
+        "block1.q",
+        "block1.k",
+        "block1.v",
+        "block1.attn_weights"
+      ],
+      "block": 0,
+      "in_features": 1024,
+      "kind": "k",
+      "name": "block0.k",
+      "out_features": 1024
+    },
+    {
+      "activation_dependencies": [
+        "block0.q",
+        "block0.k",
+        "block0.x_in",
+        "block1.q",
+        "block1.k",
+        "block1.v",
+        "block1.attn_weights"
+      ],
+      "block": 0,
+      "in_features": 1024,
+      "kind": "v",
+      "name": "block0.v",
+      "out_features": 1024
+    },
+    {
+      "activation_dependencies": [
+        "block0.attn_out",
+        "block1.q",
+        "block1.k",
+        "block1.v",
+        "block1.attn_weights"
+      ],
+      "block": 0,
+      "in_features": 1024,
+      "kind": "o",
+      "name": "block0.o",
+      "out_features": 1024
+    },
+    {
+      "activation_dependencies": [
+        "block0.norm_attn",
+        "block1.q",
+        "block1.k",
+        "block1.v",
+        "block1.attn_weights"
+      ],
+      "block": 0,
+      "in_features": 1024,
+      "kind": "ffn1",
+      "name": "block0.ffn1",
+      "out_features": 4096
+    },
+    {
+      "activation_dependencies": [
+        "block0.ffn_hidden",
+        "block1.q",
+        "block1.k",
+        "block1.v",
+        "block1.attn_weights"
+      ],
+      "block": 0,
+      "in_features": 4096,
+      "kind": "ffn2",
+      "name": "block0.ffn2",
+      "out_features": 1024
+    },
+    {
+      "activation_dependencies": [
+        "block1.k",
+        "block1.v",
+        "block1.x_in"
+      ],
+      "block": 1,
+      "in_features": 1024,
+      "kind": "q",
+      "name": "block1.q",
+      "out_features": 1024
+    },
+    {
+      "activation_dependencies": [
+        "block1.q",
+        "block1.v",
+        "block1.x_in"
+      ],
+      "block": 1,
+      "in_features": 1024,
+      "kind": "k",
+      "name": "block1.k",
+      "out_features": 1024
+    },
+    {
+      "activation_dependencies": [
+        "block1.q",
+        "block1.k",
+        "block1.x_in"
+      ],
+      "block": 1,
+      "in_features": 1024,
+      "kind": "v",
+      "name": "block1.v",
+      "out_features": 1024
+    },
+    {
+      "activation_dependencies": [
+        "block1.attn_out"
+      ],
+      "block": 1,
+      "in_features": 1024,
+      "kind": "o",
+      "name": "block1.o",
+      "out_features": 1024
+    },
+    {
+      "activation_dependencies": [
+        "block1.norm_attn"
+      ],
+      "block": 1,
+      "in_features": 1024,
+      "kind": "ffn1",
+      "name": "block1.ffn1",
+      "out_features": 4096
+    },
+    {
+      "activation_dependencies": [
+        "block1.ffn_hidden"
+      ],
+      "block": 1,
+      "in_features": 4096,
+      "kind": "ffn2",
+      "name": "block1.ffn2",
+      "out_features": 1024
+    }
+  ],
+  "optimizer_state_multiplier": 4
+}

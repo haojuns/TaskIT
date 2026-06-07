@@ -1,0 +1,16 @@
+{
+  "importance": {
+    "block0.ffn1": 0.48,
+    "block0.ffn2": 0.72,
+    "block0.k": 0.28,
+    "block0.o": 0.52,
+    "block0.q": 0.35,
+    "block0.v": 0.22,
+    "block1.ffn1": 0.43,
+    "block1.ffn2": 0.68,
+    "block1.k": 0.25,
+    "block1.o": 0.51,
+    "block1.q": 0.44,
+    "block1.v": 0.31
+  }
+}
